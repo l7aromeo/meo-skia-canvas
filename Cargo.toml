@@ -383,7 +383,7 @@ allsorts = { version = "0.17", features = [
 ], default-features = false }
 # `GetModuleHandleExW`, to pin the DLL this code is linked into for the
 # process's life -- see `unload`.
-windows-sys = { version = "0.61", features = [
+windows-sys = { version = "0.101", features = [
     "Win32_System_LibraryLoader",
 ] }
 
