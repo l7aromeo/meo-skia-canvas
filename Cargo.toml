@@ -250,7 +250,7 @@ png = "0.18"
 # range, so Cargo unifies neither with 0.42. Until that branch is published,
 # `cargo audit` reports RUSTSEC-2026-0194 and -0195 against the 0.37 copy
 # rather than this one.
-quick-xml = "0.42"
+quick-xml = "0.43"
 # Already in the tree by way of `png`, so this adds no build. Used only to
 # probe whether PNG row filtering pays for a given drawing -- see
 # `png_filter_flags`.
@@ -383,7 +383,7 @@ allsorts = { version = "0.17", features = [
 ], default-features = false }
 # `GetModuleHandleExW`, to pin the DLL this code is linked into for the
 # process's life -- see `unload`.
-windows-sys = { version = "0.61", features = [
+windows-sys = { version = "0.101", features = [
     "Win32_System_LibraryLoader",
 ] }
 
